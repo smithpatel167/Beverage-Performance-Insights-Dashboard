@@ -1,6 +1,6 @@
 # 🎯 Executive Beverage Performance Analysis Portal
 
-**🌐 Live Dashboard:** [Click Here to View the Interactive Report](https://app.fabric.microsoft.com/view?r=eyJrIjoiNmQxY2M4MzMtOTJmZi00NzBmLWJmYmQtMTk2NjY0ZDBjZWZlIiwidCI6ImMxNjQxMjEyLWJkODItNDg1Ny1hMTE1LWQxYjdiY2I4NWFjNSJ9)
+**🌐 Live Dashboard:** [Click Here to View the Interactive Report](https://app.fabric.microsoft.com/view?r=eyJrIjoiOTNiMzkwYjYtYWYwYi00MTU5LThhNWItZTQwMTM5M2UyMDVjIiwidCI6ImMxNjQxMjEyLWJkODItNDg1Ny1hMTE1LWQxYjdiY2I4NWFjNSJ9&pageName=abd9ce4c9a1497db3150)
 
 ## 🛑 Business Challenge
 
